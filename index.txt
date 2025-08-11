@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>زكريا طه - موقع شخصي</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">زكريا طه</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="active">من أنا</a></li>
+      <li><a href="#skills">مهاراتي</a></li>
+      <li><a href="#portfolio">مشاريعي</a></li>
+      <li><a href="#contact">تواصل معي</a></li>
+    </ul>
+    <div class="burger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section id="about" class="section container">
+  <h2 class="section-title">من أنا</h2>
+  <p class="section-text">
+    مرحبًا! أنا <strong>زكريا صادق محمد طه</strong>، طالب في هندسة تقنيات المعلومات، شغوف بالتقنية والبرمجة وتطوير الأنظمة. أحب التعلم المستمر والعمل على مشاريع تطبيقية تجمع بين الذكاء الاصطناعي، تطوير الويب، وتحليل البيانات.
+  </p>
+</section>
+
+<section id="skills" class="section container">
+  <h2 class="section-title">مهاراتي التقنية</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>Python</h3>
+      <div class="skill-bar">
+        <div class="skill-progress" style="width: 90%;"></div>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Flutter & Dart</h3>
+      <div class="skill-bar">
+        <div class="skill-progress" style="width: 85%;"></div>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Machine Learning</h3>
+      <div class="skill-bar">
+        <div class="skill-progress" style="width: 75%;"></div>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>JavaScript</h3>
+      <div class="skill-bar">
+        <div class="skill-progress" style="width: 70%;"></div>
+      </div>
+    </div>
+    <div class="skill-card">
+      <h3>Networking</h3>
+      <div class="skill-bar">
+        <div class="skill-progress" style="width: 80%;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="section container">
+  <h2 class="section-title">مشاريعي</h2>
+  <div class="portfolio-grid">
+    <div class="portfolio-item">
+      <img src="https://via.placeholder.com/400x220?text=Travel+Website" alt="موقع سفريات وسياحة" />
+      <h3>موقع سفريات وسياحة</h3>
+      <p>موقع متكامل لحجز وتنظيم الرحلات السياحية باستخدام Laravel وVue.js.</p>
+      <a href="https://github.com/zakaria/travel-site" target="_blank" rel="noopener noreferrer">زيارة المشروع</a>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://via.placeholder.com/400x220?text=Road+Defect+Detection" alt="نظام الكشف عن عيوب الطرق" />
+      <h3>نظام الكشف عن عيوب الطرق</h3>
+      <p>استخدمت YOLOv5 وتقنيات الذكاء الاصطناعي لتحليل الصور واكتشاف العيوب.</p>
+      <a href="https://github.com/zakaria/road-defect-detection" target="_blank" rel="noopener noreferrer">زيارة المشروع</a>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://via.placeholder.com/400x220?text=Prayer+Times+App" alt="تطبيق مواقيت الصلاة" />
+      <h3>تطبيق مواقيت الصلاة</h3>
+      <p>تطبيق Flutter يعرض مواقيت الصلاة مع إشعارات وتنبيهات ذكية.</p>
+      <a href="https://github.com/zakaria/prayer-times-app" target="_blank" rel="noopener noreferrer">زيارة المشروع</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section container">
+  <h2 class="section-title">تواصل معي</h2>
+  <p><strong>البريد الإلكتروني:</strong> <a href="mailto:eng.zakaria.sadeq.taha@gmail.com">eng.zakaria.sadeq.taha@gmail.com</a></p>
+  <p><strong>الهاتف:</strong> +967XXXXXXXXX</p>
+  <div class="social-icons">
+    <a href="https://linkedin.com/in/zakaria" target="_blank" aria-label="لينكدإن">🔗</a>
+    <a href="https://github.com/zakaria" target="_blank" aria-label="جيت هب">🐙</a>
+    <a href="https://twitter.com/zakaria" target="_blank" aria-label="تويتر">🐦</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2025 زكريا صادق محمد طه - هندسة تقنيات المعلومات. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
